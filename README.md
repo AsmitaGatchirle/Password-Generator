@@ -31,3 +31,19 @@ This project helps users generate strong and random passwords to improve securit
 4. Run the command:
    ```bash
    python password_generator.py
+📌 Project Use Case
+
+This project can be used to generate strong passwords for:
+Social media accounts
+Email accounts
+Applications and websites
+
+📈 Future Improvements
+GUI using Tkinter
+Option to exclude special characters
+Copy password to clipboard
+Save passwords to a file
+
+👩‍💻 Author
+Asmita
+Python Learner | Aspiring Developer
