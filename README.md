@@ -46,4 +46,5 @@ Save passwords to a file
 
 👩‍💻 Author
 Asmita
-Python Learner | Aspiring Developer | AIML Student
+Python Learner | Aspiring Developer | AIML Student | Student
+
